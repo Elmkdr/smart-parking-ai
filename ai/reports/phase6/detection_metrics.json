@@ -1,0 +1,392 @@
+{
+  "protocol": {
+    "val_images": 117,
+    "test_images": 450,
+    "lots": [
+      "UFPR04",
+      "UFPR05",
+      "PUCPR"
+    ],
+    "val_days": [
+      "PUCPR 2012-09-18",
+      "PUCPR 2012-09-19",
+      "PUCPR 2012-10-31",
+      "PUCPR 2012-11-09",
+      "UFPR04 2012-12-13",
+      "UFPR04 2012-12-18",
+      "UFPR04 2012-12-22",
+      "UFPR04 2013-01-19",
+      "UFPR04 2013-01-21",
+      "UFPR05 2013-03-11",
+      "UFPR05 2013-03-12",
+      "UFPR05 2013-03-20",
+      "UFPR05 2013-03-21"
+    ],
+    "test_days": [
+      "PUCPR 2012-09-15",
+      "PUCPR 2012-09-16",
+      "PUCPR 2012-09-21",
+      "PUCPR 2012-09-28",
+      "PUCPR 2012-10-09",
+      "PUCPR 2012-10-13",
+      "PUCPR 2012-10-23",
+      "PUCPR 2012-10-29",
+      "PUCPR 2012-10-30",
+      "PUCPR 2012-11-20",
+      "UFPR04 2012-12-21",
+      "UFPR04 2012-12-25",
+      "UFPR04 2012-12-26",
+      "UFPR04 2012-12-27",
+      "UFPR04 2013-01-15",
+      "UFPR04 2013-01-18",
+      "UFPR04 2013-01-22",
+      "UFPR05 2013-02-24",
+      "UFPR05 2013-02-26",
+      "UFPR05 2013-03-03",
+      "UFPR05 2013-03-06",
+      "UFPR05 2013-03-10",
+      "UFPR05 2013-03-13",
+      "UFPR05 2013-04-08",
+      "UFPR05 2013-04-09",
+      "UFPR05 2013-04-15"
+    ],
+    "unlabelled_spaces_ignored": 127
+  },
+  "yolo_selected_on_validation": {
+    "weights": "yolo11s.pt",
+    "imgsz": 1280,
+    "conf": 0.05,
+    "min_coverage": 0.4,
+    "f1": 0.9098270150901729,
+    "accuracy": 0.8874080882352942,
+    "precision": 0.9994609164420485,
+    "recall": 0.8349470839900923,
+    "median_ms": 1346.0302997846156
+  },
+  "methods": {
+    "classifier": {
+      "overall": {
+        "spaces": {
+          "accuracy": 0.9990029114984246,
+          "precision": 0.9991291267516428,
+          "recall": 0.9988918790565142,
+          "f1": 0.9990104888185236,
+          "confusion_matrix": [
+            [
+              12428,
+              11
+            ],
+            [
+              14,
+              12620
+            ]
+          ]
+        },
+        "images": 450,
+        "count_mae": 0.05555555555555555,
+        "occupancy_pct_mae": 0.12031746031746034,
+        "images_exact_count": 0.9555555555555556
+      },
+      "by_lot": {
+        "UFPR04": {
+          "spaces": {
+            "accuracy": 0.999523241954708,
+            "precision": 0.9992836676217765,
+            "recall": 0.9992836676217765,
+            "f1": 0.9992836676217765,
+            "confusion_matrix": [
+              [
+                2798,
+                1
+              ],
+              [
+                1,
+                1395
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 0.013333333333333334,
+          "occupancy_pct_mae": 0.047619047619047616,
+          "images_exact_count": 0.9866666666666667
+        },
+        "UFPR05": {
+          "spaces": {
+            "accuracy": 0.9973239672185984,
+            "precision": 0.9979683972911964,
+            "recall": 0.9984191508581752,
+            "f1": 0.9981937231880785,
+            "confusion_matrix": [
+              [
+                1542,
+                9
+              ],
+              [
+                7,
+                4421
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 0.10666666666666667,
+          "occupancy_pct_mae": 0.2666666666666667,
+          "images_exact_count": 0.92
+        },
+        "PUCPR": {
+          "spaces": {
+            "accuracy": 0.9995301698100544,
+            "precision": 0.9998530492285085,
+            "recall": 0.9991189427312775,
+            "f1": 0.9994858611825193,
+            "confusion_matrix": [
+              [
+                8088,
+                1
+              ],
+              [
+                6,
+                6804
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 0.04666666666666667,
+          "occupancy_pct_mae": 0.04666666666666667,
+          "images_exact_count": 0.96
+        }
+      },
+      "by_weather": {
+        "overcast": {
+          "spaces": {
+            "accuracy": 0.999523639395022,
+            "precision": 0.9997716894977169,
+            "recall": 0.9993153811045185,
+            "f1": 0.9995434832230085,
+            "confusion_matrix": [
+              [
+                4014,
+                1
+              ],
+              [
+                3,
+                4379
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 0.02666666666666667,
+          "occupancy_pct_mae": 0.0638095238095238,
+          "images_exact_count": 0.9733333333333334
+        },
+        "rainy": {
+          "spaces": {
+            "accuracy": 0.9992846071300823,
+            "precision": 0.9997920565606155,
+            "recall": 0.9989611468938292,
+            "f1": 0.9993764290168364,
+            "confusion_matrix": [
+              [
+                3573,
+                1
+              ],
+              [
+                5,
+                4808
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 0.04,
+          "occupancy_pct_mae": 0.08714285714285715,
+          "images_exact_count": 0.9666666666666667
+        },
+        "sunny": {
+          "spaces": {
+            "accuracy": 0.9981903727832067,
+            "precision": 0.9973852411388727,
+            "recall": 0.9982553067752253,
+            "f1": 0.9978200842900741,
+            "confusion_matrix": [
+              [
+                4841,
+                9
+              ],
+              [
+                6,
+                3433
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 0.1,
+          "occupancy_pct_mae": 0.21,
+          "images_exact_count": 0.9266666666666666
+        }
+      },
+      "median_ms_per_image": 214.2,
+      "p95_ms_per_image": 634.2399999999997
+    },
+    "yolo": {
+      "overall": {
+        "spaces": {
+          "accuracy": 0.9075898376739919,
+          "precision": 0.9970131997302245,
+          "recall": 0.8190596802279563,
+          "f1": 0.8993177769087037,
+          "confusion_matrix": [
+            [
+              12408,
+              31
+            ],
+            [
+              2286,
+              10348
+            ]
+          ]
+        },
+        "images": 450,
+        "count_mae": 5.135555555555555,
+        "occupancy_pct_mae": 5.767824222561066,
+        "images_exact_count": 0.5777777777777777
+      },
+      "by_lot": {
+        "UFPR04": {
+          "spaces": {
+            "accuracy": 0.9966626936829559,
+            "precision": 0.9956958393113343,
+            "recall": 0.994269340974212,
+            "f1": 0.9949820788530466,
+            "confusion_matrix": [
+              [
+                2793,
+                6
+              ],
+              [
+                8,
+                1388
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 0.09333333333333334,
+          "occupancy_pct_mae": 0.33597883597883593,
+          "images_exact_count": 0.9266666666666666
+        },
+        "UFPR05": {
+          "spaces": {
+            "accuracy": 0.9724034119417962,
+            "precision": 1.0,
+            "recall": 0.9627371273712737,
+            "f1": 0.9810148429409734,
+            "confusion_matrix": [
+              [
+                1551,
+                0
+              ],
+              [
+                165,
+                4263
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 1.1,
+          "occupancy_pct_mae": 2.7538911381016646,
+          "images_exact_count": 0.43333333333333335
+        },
+        "PUCPR": {
+          "spaces": {
+            "accuracy": 0.8565004362708907,
+            "precision": 0.9947056332062685,
+            "recall": 0.6897209985315712,
+            "f1": 0.814602844259452,
+            "confusion_matrix": [
+              [
+                8064,
+                25
+              ],
+              [
+                2113,
+                4697
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 14.213333333333333,
+          "occupancy_pct_mae": 14.213602693602692,
+          "images_exact_count": 0.37333333333333335
+        }
+      },
+      "by_weather": {
+        "overcast": {
+          "spaces": {
+            "accuracy": 0.9314040728831725,
+            "precision": 0.9992130115424974,
+            "recall": 0.8692377909630306,
+            "f1": 0.9297046619477667,
+            "confusion_matrix": [
+              [
+                4012,
+                3
+              ],
+              [
+                573,
+                3809
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 3.84,
+          "occupancy_pct_mae": 4.471630591630592,
+          "images_exact_count": 0.6266666666666667
+        },
+        "rainy": {
+          "spaces": {
+            "accuracy": 0.8912602837725051,
+            "precision": 0.9989767203888462,
+            "recall": 0.811344275919385,
+            "f1": 0.8954368264159597,
+            "confusion_matrix": [
+              [
+                3570,
+                4
+              ],
+              [
+                908,
+                3905
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 6.04,
+          "occupancy_pct_mae": 6.841101335311863,
+          "images_exact_count": 0.49333333333333335
+        },
+        "sunny": {
+          "spaces": {
+            "accuracy": 0.8999879358185547,
+            "precision": 0.9909706546275395,
+            "recall": 0.7659203256760686,
+            "f1": 0.8640314908971626,
+            "confusion_matrix": [
+              [
+                4826,
+                24
+              ],
+              [
+                805,
+                2634
+              ]
+            ]
+          },
+          "images": 150,
+          "count_mae": 5.526666666666666,
+          "occupancy_pct_mae": 5.9907407407407405,
+          "images_exact_count": 0.6133333333333333
+        }
+      },
+      "median_ms_per_image": 1460.05,
+      "p95_ms_per_image": 2290.769999999997
+    }
+  }
+}

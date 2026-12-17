@@ -1,0 +1,96 @@
+{
+  "name": "Occupancy forecaster \u2014 B1 car park \u00d7 day type \u00d7 slot",
+  "kind": "B1 car park \u00d7 day type \u00d7 slot",
+  "version": "phase7-v1",
+  "sha256": "e6b26c2919b87cdff1d554cab5ad0870fcb8affbc91632adef8cba476f875f2d",
+  "slot_minutes": 30,
+  "features": [
+    "car park",
+    "day of week",
+    "weekend",
+    "time of day"
+  ],
+  "series": [
+    "cnr-ext",
+    "pklot-pucpr",
+    "pklot-ufpr04",
+    "pklot-ufpr05"
+  ],
+  "chosen_on_validation": {
+    "B0 car park \u00d7 slot": 26.691,
+    "B1 car park \u00d7 day type \u00d7 slot": 15.313,
+    "B2 car park \u00d7 weekday \u00d7 slot": 16.671,
+    "GBM": 15.361,
+    "GBM + weather": 15.961
+  },
+  "params": null,
+  "trained_on": "train + validation days of the real dataset series (no app data)",
+  "valid_hours": {
+    "cnr-ext": {
+      "first_slot_min": 420,
+      "last_slot_min": 1020
+    },
+    "pklot-pucpr": {
+      "first_slot_min": 360,
+      "last_slot_min": 1080
+    },
+    "pklot-ufpr04": {
+      "first_slot_min": 540,
+      "last_slot_min": 1230
+    },
+    "pklot-ufpr05": {
+      "first_slot_min": 360,
+      "last_slot_min": 1110
+    }
+  },
+  "data_period": {
+    "cnr-ext": [
+      "2015-11-12",
+      "2016-02-12"
+    ],
+    "pklot-pucpr": [
+      "2012-09-11",
+      "2012-11-20"
+    ],
+    "pklot-ufpr04": [
+      "2012-12-07",
+      "2013-01-29"
+    ],
+    "pklot-ufpr05": [
+      "2013-02-22",
+      "2013-04-16"
+    ]
+  },
+  "test": {
+    "B0 car park \u00d7 slot": {
+      "mae_pp": 32.121,
+      "rmse_pp": 38.211,
+      "bias_pp": -3.754,
+      "n_slots": 401
+    },
+    "B1 car park \u00d7 day type \u00d7 slot": {
+      "mae_pp": 17.082,
+      "rmse_pp": 26.14,
+      "bias_pp": -9.931,
+      "n_slots": 401
+    },
+    "B2 car park \u00d7 weekday \u00d7 slot": {
+      "mae_pp": 19.156,
+      "rmse_pp": 28.836,
+      "bias_pp": -9.111,
+      "n_slots": 401
+    },
+    "GBM": {
+      "mae_pp": 16.549,
+      "rmse_pp": 25.153,
+      "bias_pp": -10.43,
+      "n_slots": 401
+    },
+    "GBM + weather": {
+      "mae_pp": 17.73,
+      "rmse_pp": 27.863,
+      "bias_pp": -12.268,
+      "n_slots": 401
+    }
+  }
+}

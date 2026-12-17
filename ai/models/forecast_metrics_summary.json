@@ -1,0 +1,104 @@
+{
+  "deployed": "B1 car park × day type × slot",
+  "selection": "lowest validation MAE among models usable at prediction time (weather excluded)",
+  "unit": "percentage points of occupancy",
+  "validation_mae_pp": {
+    "B0 car park × slot": 26.691,
+    "B1 car park × day type × slot": 15.313,
+    "B2 car park × weekday × slot": 16.671,
+    "GBM": 15.361,
+    "GBM + weather": 15.961
+  },
+  "test": {
+    "B0 car park × slot": {
+      "mae_pp": 32.121,
+      "rmse_pp": 38.211,
+      "bias_pp": -3.754,
+      "served_hours_mae_pp": 31.768,
+      "by_series_mae_pp": {
+        "cnr-ext": 28.422,
+        "pklot-pucpr": 26.059,
+        "pklot-ufpr04": 47.813,
+        "pklot-ufpr05": 27.293
+      }
+    },
+    "B1 car park × day type × slot": {
+      "mae_pp": 17.082,
+      "rmse_pp": 26.14,
+      "bias_pp": -9.931,
+      "served_hours_mae_pp": 16.713,
+      "by_series_mae_pp": {
+        "cnr-ext": 1.98,
+        "pklot-pucpr": 11.987,
+        "pklot-ufpr04": 32.686,
+        "pklot-ufpr05": 17.988
+      }
+    },
+    "B2 car park × weekday × slot": {
+      "mae_pp": 19.156,
+      "rmse_pp": 28.836,
+      "bias_pp": -9.111,
+      "served_hours_mae_pp": 18.911,
+      "by_series_mae_pp": {
+        "cnr-ext": 2.371,
+        "pklot-pucpr": 11.975,
+        "pklot-ufpr04": 39.671,
+        "pklot-ufpr05": 19.118
+      }
+    },
+    "GBM": {
+      "mae_pp": 16.549,
+      "rmse_pp": 25.153,
+      "bias_pp": -10.43,
+      "served_hours_mae_pp": 16.726,
+      "by_series_mae_pp": {
+        "cnr-ext": 1.969,
+        "pklot-pucpr": 10.495,
+        "pklot-ufpr04": 32.569,
+        "pklot-ufpr05": 17.989
+      }
+    },
+    "GBM + weather": {
+      "mae_pp": 17.73,
+      "rmse_pp": 27.863,
+      "bias_pp": -12.268,
+      "served_hours_mae_pp": 17.505,
+      "by_series_mae_pp": {
+        "cnr-ext": 4.004,
+        "pklot-pucpr": 12.555,
+        "pklot-ufpr04": 32.2,
+        "pklot-ufpr05": 18.986
+      }
+    }
+  },
+  "test_days": {
+    "cnr-ext": [
+      "2016-01-16",
+      "2016-01-18",
+      "2016-02-12"
+    ],
+    "pklot-pucpr": [
+      "2012-11-08",
+      "2012-11-09",
+      "2012-11-10",
+      "2012-11-11",
+      "2012-11-20"
+    ],
+    "pklot-ufpr04": [
+      "2013-01-20",
+      "2013-01-21",
+      "2013-01-22",
+      "2013-01-29"
+    ],
+    "pklot-ufpr05": [
+      "2013-04-12",
+      "2013-04-13",
+      "2013-04-14",
+      "2013-04-15",
+      "2013-04-16"
+    ]
+  },
+  "test_slots": 401,
+  "served_test_slots": 372,
+  "source": "reports/phase7/metrics.json (python -m smartpark_ai.forecast.train_forecast)"
+}

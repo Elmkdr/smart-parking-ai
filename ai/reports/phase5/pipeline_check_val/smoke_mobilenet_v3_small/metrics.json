@@ -1,0 +1,336 @@
+{
+  "run": "smoke_mobilenet_v3_small",
+  "model": "mobilenet_v3_small",
+  "input_size": 128,
+  "checkpoint_epoch": 1,
+  "selected_by": "best validation F1 (test sets not used)",
+  "validation_at_checkpoint": {
+    "accuracy": 0.98046875,
+    "precision": 0.9958677685950413,
+    "recall": 0.964,
+    "f1": 0.9796747967479674,
+    "confusion_matrix": [
+      [
+        261,
+        1
+      ],
+      [
+        9,
+        241
+      ]
+    ],
+    "loss": 0.08450773265212774
+  },
+  "parameters": 1519906,
+  "checkpoint_mb": 5.91,
+  "test": {
+    "combined": {
+      "n": 8000,
+      "accuracy": 0.977125,
+      "precision": 0.9943019943019943,
+      "recall": 0.95975,
+      "f1": 0.9767205190179367,
+      "confusion_matrix": [
+        [
+          3978,
+          22
+        ],
+        [
+          161,
+          3839
+        ]
+      ]
+    },
+    "val": {
+      "n": 8000,
+      "loss": 0.10069658109545708,
+      "accuracy": 0.977125,
+      "precision": 0.9943019943019943,
+      "recall": 0.95975,
+      "f1": 0.9767205190179367,
+      "confusion_matrix": [
+        [
+          3978,
+          22
+        ],
+        [
+          161,
+          3839
+        ]
+      ],
+      "seconds": 116.7
+    }
+  },
+  "evaluated_sets": [
+    "val"
+  ],
+  "by_weather": {
+    "val": {
+      "overcast": {
+        "n": 3923,
+        "accuracy": 0.9790976293652817,
+        "precision": 0.9923167848699763,
+        "recall": 0.9605263157894737,
+        "f1": 0.9761627906976744,
+        "confusion_matrix": [
+          [
+            2162,
+            13
+          ],
+          [
+            69,
+            1679
+          ]
+        ]
+      },
+      "rainy": {
+        "n": 708,
+        "accuracy": 0.9971751412429378,
+        "precision": 1.0,
+        "recall": 0.994750656167979,
+        "f1": 0.9973684210526316,
+        "confusion_matrix": [
+          [
+            327,
+            0
+          ],
+          [
+            2,
+            379
+          ]
+        ]
+      },
+      "sunny": {
+        "n": 3369,
+        "accuracy": 0.9706144256455922,
+        "precision": 0.9949720670391061,
+        "recall": 0.9518973810796365,
+        "f1": 0.9729582081398525,
+        "confusion_matrix": [
+          [
+            1489,
+            9
+          ],
+          [
+            90,
+            1781
+          ]
+        ]
+      }
+    }
+  },
+  "by_camera": {
+    "val": {
+      "PUCPR": {
+        "n": 2376,
+        "accuracy": 0.9987373737373737,
+        "precision": 1.0,
+        "recall": 0.997270245677889,
+        "f1": 0.9986332574031891,
+        "confusion_matrix": [
+          [
+            1277,
+            0
+          ],
+          [
+            3,
+            1096
+          ]
+        ]
+      },
+      "UFPR04": {
+        "n": 848,
+        "accuracy": 0.9893867924528302,
+        "precision": 1.0,
+        "recall": 0.9723926380368099,
+        "f1": 0.9860031104199067,
+        "confusion_matrix": [
+          [
+            522,
+            0
+          ],
+          [
+            9,
+            317
+          ]
+        ]
+      },
+      "UFPR05": {
+        "n": 776,
+        "accuracy": 0.9871134020618557,
+        "precision": 0.9982363315696648,
+        "recall": 0.9843478260869565,
+        "f1": 0.9912434325744308,
+        "confusion_matrix": [
+          [
+            200,
+            1
+          ],
+          [
+            9,
+            566
+          ]
+        ]
+      },
+      "camera1": {
+        "n": 414,
+        "accuracy": 0.8864734299516909,
+        "precision": 0.964824120603015,
+        "recall": 0.8275862068965517,
+        "f1": 0.8909512761020881,
+        "confusion_matrix": [
+          [
+            175,
+            7
+          ],
+          [
+            40,
+            192
+          ]
+        ]
+      },
+      "camera2": {
+        "n": 101,
+        "accuracy": 0.9603960396039604,
+        "precision": 1.0,
+        "recall": 0.9344262295081968,
+        "f1": 0.9661016949152542,
+        "confusion_matrix": [
+          [
+            40,
+            0
+          ],
+          [
+            4,
+            57
+          ]
+        ]
+      },
+      "camera3": {
+        "n": 245,
+        "accuracy": 0.9755102040816327,
+        "precision": 1.0,
+        "recall": 0.9555555555555556,
+        "f1": 0.9772727272727273,
+        "confusion_matrix": [
+          [
+            110,
+            0
+          ],
+          [
+            6,
+            129
+          ]
+        ]
+      },
+      "camera4": {
+        "n": 426,
+        "accuracy": 0.9507042253521126,
+        "precision": 1.0,
+        "recall": 0.9106382978723404,
+        "f1": 0.9532293986636972,
+        "confusion_matrix": [
+          [
+            191,
+            0
+          ],
+          [
+            21,
+            214
+          ]
+        ]
+      },
+      "camera5": {
+        "n": 574,
+        "accuracy": 0.9790940766550522,
+        "precision": 1.0,
+        "recall": 0.9577464788732394,
+        "f1": 0.9784172661870504,
+        "confusion_matrix": [
+          [
+            290,
+            0
+          ],
+          [
+            12,
+            272
+          ]
+        ]
+      },
+      "camera6": {
+        "n": 575,
+        "accuracy": 0.9756521739130435,
+        "precision": 1.0,
+        "recall": 0.9494584837545126,
+        "f1": 0.9740740740740741,
+        "confusion_matrix": [
+          [
+            298,
+            0
+          ],
+          [
+            14,
+            263
+          ]
+        ]
+      },
+      "camera7": {
+        "n": 634,
+        "accuracy": 0.9652996845425867,
+        "precision": 1.0,
+        "recall": 0.9188191881918819,
+        "f1": 0.9576923076923077,
+        "confusion_matrix": [
+          [
+            363,
+            0
+          ],
+          [
+            22,
+            249
+          ]
+        ]
+      },
+      "camera8": {
+        "n": 676,
+        "accuracy": 0.977810650887574,
+        "precision": 0.9781931464174455,
+        "recall": 0.9751552795031055,
+        "f1": 0.9766718506998445,
+        "confusion_matrix": [
+          [
+            347,
+            7
+          ],
+          [
+            8,
+            314
+          ]
+        ]
+      },
+      "camera9": {
+        "n": 355,
+        "accuracy": 0.9436619718309859,
+        "precision": 0.96045197740113,
+        "recall": 0.9289617486338798,
+        "f1": 0.9444444444444444,
+        "confusion_matrix": [
+          [
+            165,
+            7
+          ],
+          [
+            13,
+            170
+          ]
+        ]
+      }
+    }
+  },
+  "latency_cpu": {
+    "threads": 1,
+    "batch1_ms_median_incl_preprocessing": 30.43,
+    "batch1_ms_p95_incl_preprocessing": 46.71,
+    "batch64_patches_per_s_model_only": 107.7
+  }
+}

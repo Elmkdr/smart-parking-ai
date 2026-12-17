@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "leaflet/dist/leaflet.css";
+
+/* ---- Design tokens: white + dark-blue palette --------------------------------- */
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy-50: #f2f5fb;
+  --color-navy-100: #e3e9f5;
+  --color-navy-200: #c3d0ea;
+  --color-navy-300: #94abd8;
+  --color-navy-400: #5f7fc0;
+  --color-navy-500: #3d5fa8;
+  --color-navy-600: #2c478c;
+  --color-navy-700: #233a72;
+  --color-navy-800: #172a57;
+  --color-navy-900: #0b1f4b;
+  --color-navy-950: #071335;
+
+  --color-brand: #1d4ed8;
+  --color-brand-hover: #1e40af;
+  --color-accent: #38bdf8;
+
+  /* parking-space states, used consistently in every screen */
+  --color-free: #008a17;
+  --color-occupied: #ec4647;
+  --color-reserved: #257de0;
+  --color-offline: #64748b;
+
+  --shadow-card: 0 1px 2px rgb(11 31 75 / 0.06), 0 4px 16px rgb(11 31 75 / 0.06);
+  --animate-fade-in: fade-in 0.25s ease-out;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply bg-navy-50 text-navy-950; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-brand; }
+}
+
+/* Leaflet popups match the app typography */
+.leaflet-container { font-family: var(--font-sans); }
+.leaflet-popup-content { margin: 12px 14px; }

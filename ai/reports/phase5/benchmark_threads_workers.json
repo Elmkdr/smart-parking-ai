@@ -1,0 +1,17 @@
+{
+  "note": "MobileNetV3-Small, 1,920 patches, 2nd epoch (workers already started), 128 px, batch 64",
+  "results": {
+    "bench_t2_w2": {
+      "train_imgs_per_s": 34.0,
+      "peak_rss_mb": 1569
+    },
+    "bench_t3_w1": {
+      "train_imgs_per_s": 35.4,
+      "peak_rss_mb": 1140
+    },
+    "bench_t4_w2": {
+      "train_imgs_per_s": 38.3,
+      "peak_rss_mb": 1555
+    }
+  }
+}

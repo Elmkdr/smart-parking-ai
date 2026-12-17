@@ -1,0 +1,7 @@
+{
+  "weights": "yolo11s.pt",
+  "imgsz": 1280,
+  "conf": 0.05,
+  "min_coverage": 0.4,
+  "selected_on": "PKLot validation days (117 images), best space-level F1"
+}

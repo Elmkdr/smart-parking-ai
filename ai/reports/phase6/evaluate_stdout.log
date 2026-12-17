@@ -1,0 +1,25 @@
+validation images: 117, test images: 450
+1) choosing the YOLO configuration on validation days
+  val yolo11n.pt @640: 117 images, median 156 ms/image
+  val yolo11n.pt @1280: 117 images, median 521 ms/image
+  val yolo11s.pt @640: 117 images, median 371 ms/image
+  val yolo11s.pt @1280: 117 images, median 1346 ms/image
+  chosen: {'weights': 'yolo11s.pt', 'imgsz': 1280, 'conf': 0.05, 'min_coverage': 0.4, 'f1': 0.9098270150901729, 'accuracy': 0.8874080882352942, 'precision': 0.9994609164420485, 'recall': 0.8349470839900923, 'median_ms': 1346.0302997846156}
+2) test days, both methods
+  30/450 images
+  60/450 images
+  90/450 images
+  120/450 images
+  150/450 images
+  180/450 images
+  210/450 images
+  240/450 images
+  270/450 images
+  300/450 images
+  330/450 images
+  360/450 images
+  390/450 images
+  420/450 images
+  450/450 images
+classifier {"spaces": {"accuracy": 0.9990029114984246, "precision": 0.9991291267516428, "recall": 0.9988918790565142, "f1": 0.9990104888185236, "confusion_matrix": [[12428, 11], [14, 12620]]}, "images": 450, "count_mae": 0.05555555555555555, "occupancy_pct_mae": 0.12031746031746034, "images_exact_count": 0.9555555555555556} 214 ms/image
+yolo {"spaces": {"accuracy": 0.9075898376739919, "precision": 0.9970131997302245, "recall": 0.8190596802279563, "f1": 0.8993177769087037, "confusion_matrix": [[12408, 31], [2286, 10348]]}, "images": 450, "count_mae": 5.135555555555555, "occupancy_pct_mae": 5.767824222561066, "images_exact_count": 0.5777777777777777} 1460 ms/image

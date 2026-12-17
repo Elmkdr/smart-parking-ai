@@ -1,0 +1,30 @@
+# secrets
+.env
+*.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# node
+node_modules/
+dist/
+
+# datasets and large artefacts (downloaded / generated locally)
+ai/data/
+ai/models/*.pt
+ai/models/*.onnx
+backend/media/
+# AI trained models and checkpoints
+*.pt
+*.pth
+*.pkl
+*.onnx
+
+# AI training outputs
+ai/reports/phase5/runs/

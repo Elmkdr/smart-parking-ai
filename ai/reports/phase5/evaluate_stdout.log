@@ -1,0 +1,56 @@
+main_malexnet · test_cnr_ext: acc 0.9841 F1 0.9862 (31,819 patches, 62.5 s)
+main_malexnet · test_pklot: acc 0.9873 F1 0.9855 (40,000 patches, 74.7 s)
+{
+  "run": "main_malexnet",
+  "combined": {
+    "n": 71819,
+    "accuracy": 0.9858811735056183,
+    "precision": 0.979009538598048,
+    "recall": 0.9927735912720729,
+    "f1": 0.9858435248785391,
+    "confusion_matrix": [
+      [
+        35498,
+        757
+      ],
+      [
+        257,
+        35307
+      ]
+    ]
+  },
+  "latency": {
+    "threads": 3,
+    "batch1_ms_median_incl_preprocessing": 3.01,
+    "batch1_ms_p95_incl_preprocessing": 8.1,
+    "batch64_patches_per_s_model_only": 2212.2
+  }
+}
+main_mobilenet_v3_small · test_cnr_ext: acc 0.9977 F1 0.9980 (31,819 patches, 101.9 s)
+main_mobilenet_v3_small · test_pklot: acc 0.9989 F1 0.9987 (40,000 patches, 130.6 s)
+{
+  "run": "main_mobilenet_v3_small",
+  "combined": {
+    "n": 71819,
+    "accuracy": 0.9983569807432574,
+    "precision": 0.9979769598201742,
+    "recall": 0.9987065571926668,
+    "f1": 0.9983416252072969,
+    "confusion_matrix": [
+      [
+        36183,
+        72
+      ],
+      [
+        46,
+        35518
+      ]
+    ]
+  },
+  "latency": {
+    "threads": 3,
+    "batch1_ms_median_incl_preprocessing": 12.32,
+    "batch1_ms_p95_incl_preprocessing": 16.01,
+    "batch64_patches_per_s_model_only": 400.2
+  }
+}

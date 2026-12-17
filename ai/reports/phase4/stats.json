@@ -1,0 +1,18 @@
+{
+  "patches_indexed": 840816,
+  "patches_kept": 840596,
+  "patches_excluded": 220,
+  "by_dataset": {
+    "cnr_ext": 144901,
+    "pklot": 695695
+  },
+  "occupied_share": {
+    "cnr_ext": 0.5471,
+    "pklot": 0.4854
+  },
+  "exact_duplicate_files": 194,
+  "exact_duplicate_groups": 79,
+  "duplicates_with_conflicting_labels": 79,
+  "duplicate_files_left_after_exclusion": 0,
+  "pklot_full_images": 12416
+}

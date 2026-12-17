@@ -1,0 +1,26 @@
+{
+  "cnr_ext": {
+    "no_label": 0,
+    "missing_in_csv": 0,
+    "corrupt": 0,
+    "patches": 144965,
+    "label_mismatch_csv": 26,
+    "labels_without_file": 0,
+    "labels_listed": 144965
+  },
+  "pklot": {
+    "corrupt": 0,
+    "patches": 695851,
+    "full_xml": 12416,
+    "full_images": 12417,
+    "other_files": 3,
+    "xml_without_image": 0,
+    "images_without_xml": 1,
+    "other_examples": [
+      "PKLot/PklotInfo.pdf",
+      "PKLot/licence",
+      "PKLot/readme.txt"
+    ]
+  },
+  "seconds": 582
+}

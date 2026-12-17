@@ -1,0 +1,81 @@
+mobilenet_v3_small: 1,519,906 parameters · train 40,000 · val 8,000 · 625 steps/epoch
+  epoch 0 step 0/625 loss 0.7383 7.3 img/s rss 703 MB
+  epoch 0 step 100/625 loss 0.0678 63.7 img/s rss 524 MB
+  epoch 0 step 200/625 loss 0.0151 67.9 img/s rss 526 MB
+  epoch 0 step 300/625 loss 0.0013 68.9 img/s rss 553 MB
+  epoch 0 step 400/625 loss 0.0245 69.5 img/s rss 533 MB
+  epoch 0 step 500/625 loss 0.0048 69.6 img/s rss 453 MB
+  epoch 0 step 600/625 loss 0.0042 69.2 img/s rss 370 MB
+epoch 0: train loss 0.0622 acc 0.9738 | val loss 0.0356 acc 0.9928 F1 0.9928 | 615.3 s · peak 703 MB · best
+  epoch 1 step 0/625 loss 0.0037 41.2 img/s rss 508 MB
+  epoch 1 step 100/625 loss 0.0004 66.4 img/s rss 584 MB
+  epoch 1 step 200/625 loss 0.0728 69.5 img/s rss 608 MB
+  epoch 1 step 300/625 loss 0.0003 70.4 img/s rss 591 MB
+  epoch 1 step 400/625 loss 0.0106 71.0 img/s rss 579 MB
+  epoch 1 step 500/625 loss 0.0004 71.2 img/s rss 544 MB
+  epoch 1 step 600/625 loss 0.0008 71.2 img/s rss 525 MB
+epoch 1: train loss 0.0214 acc 0.9933 | val loss 0.0221 acc 0.9950 F1 0.9950 | 583.9 s · peak 703 MB · best
+  epoch 2 step 0/625 loss 0.0038 19.5 img/s rss 557 MB
+  epoch 2 step 100/625 loss 0.0006 69.1 img/s rss 289 MB
+  epoch 2 step 200/625 loss 0.0888 68.9 img/s rss 255 MB
+  epoch 2 step 300/625 loss 0.0010 70.1 img/s rss 272 MB
+  epoch 2 step 400/625 loss 0.0124 17.3 img/s rss 108 MB
+  epoch 2 step 500/625 loss 0.0550 20.3 img/s rss 251 MB
+  epoch 2 step 600/625 loss 0.1268 23.0 img/s rss 264 MB
+epoch 2: train loss 0.0154 acc 0.9954 | val loss 0.0231 acc 0.9945 F1 0.9945 | 1719.0 s · peak 703 MB
+  epoch 3 step 0/625 loss 0.0012 42.4 img/s rss 273 MB
+  epoch 3 step 100/625 loss 0.1258 69.4 img/s rss 329 MB
+  epoch 3 step 200/625 loss 0.0066 71.1 img/s rss 276 MB
+  epoch 3 step 300/625 loss 0.0459 71.5 img/s rss 270 MB
+  epoch 3 step 400/625 loss 0.0010 70.5 img/s rss 264 MB
+  epoch 3 step 500/625 loss 0.0006 70.9 img/s rss 265 MB
+  epoch 3 step 600/625 loss 0.0005 71.2 img/s rss 242 MB
+epoch 3: train loss 0.0134 acc 0.9957 | val loss 0.0181 acc 0.9958 F1 0.9958 | 586.9 s · peak 703 MB · best
+  epoch 4 step 0/625 loss 0.0073 43.7 img/s rss 295 MB
+  epoch 4 step 100/625 loss 0.0010 70.5 img/s rss 269 MB
+  epoch 4 step 200/625 loss 0.0248 70.1 img/s rss 293 MB
+  epoch 4 step 300/625 loss 0.0006 70.9 img/s rss 275 MB
+  epoch 4 step 400/625 loss 0.0478 70.7 img/s rss 269 MB
+  epoch 4 step 500/625 loss 0.0004 71.0 img/s rss 276 MB
+  epoch 4 step 600/625 loss 0.0183 71.1 img/s rss 313 MB
+epoch 4: train loss 0.0098 acc 0.9971 | val loss 0.0193 acc 0.9954 F1 0.9954 | 584.7 s · peak 703 MB
+  epoch 5 step 0/625 loss 0.0017 52.2 img/s rss 256 MB
+  epoch 5 step 100/625 loss 0.0141 68.4 img/s rss 319 MB
+  epoch 5 step 200/625 loss 0.0071 70.1 img/s rss 292 MB
+  epoch 5 step 300/625 loss 0.0034 70.8 img/s rss 308 MB
+  epoch 5 step 400/625 loss 0.0001 70.7 img/s rss 292 MB
+  epoch 5 step 500/625 loss 0.0007 71.1 img/s rss 292 MB
+  epoch 5 step 600/625 loss 0.0006 71.4 img/s rss 316 MB
+epoch 5: train loss 0.0073 acc 0.9979 | val loss 0.0197 acc 0.9964 F1 0.9964 | 584.2 s · peak 703 MB · best
+  epoch 6 step 0/625 loss 0.0008 55.1 img/s rss 242 MB
+  epoch 6 step 100/625 loss 0.0004 70.1 img/s rss 278 MB
+  epoch 6 step 200/625 loss 0.0054 71.4 img/s rss 293 MB
+  epoch 6 step 300/625 loss 0.0008 71.9 img/s rss 298 MB
+  epoch 6 step 400/625 loss 0.0002 71.7 img/s rss 278 MB
+  epoch 6 step 500/625 loss 0.0001 71.7 img/s rss 268 MB
+  epoch 6 step 600/625 loss 0.0012 71.9 img/s rss 245 MB
+epoch 6: train loss 0.0046 acc 0.9986 | val loss 0.0186 acc 0.9965 F1 0.9965 | 578.6 s · peak 703 MB · best
+  epoch 7 step 0/625 loss 0.0000 56.7 img/s rss 269 MB
+  epoch 7 step 100/625 loss 0.0000 70.8 img/s rss 292 MB
+  epoch 7 step 200/625 loss 0.0014 70.3 img/s rss 277 MB
+  epoch 7 step 300/625 loss 0.0089 71.1 img/s rss 272 MB
+  epoch 7 step 400/625 loss 0.0015 71.2 img/s rss 270 MB
+  epoch 7 step 500/625 loss 0.0000 71.3 img/s rss 290 MB
+  epoch 7 step 600/625 loss 0.0013 69.7 img/s rss 266 MB
+epoch 7: train loss 0.0028 acc 0.9990 | val loss 0.0218 acc 0.9964 F1 0.9964 | 598.5 s · peak 703 MB
+  epoch 8 step 0/625 loss 0.0001 52.8 img/s rss 252 MB
+  epoch 8 step 100/625 loss 0.0000 70.2 img/s rss 269 MB
+  epoch 8 step 200/625 loss 0.0007 70.2 img/s rss 264 MB
+  epoch 8 step 300/625 loss 0.0002 70.6 img/s rss 303 MB
+  epoch 8 step 400/625 loss 0.0004 68.7 img/s rss 264 MB
+  epoch 8 step 500/625 loss 0.0001 68.5 img/s rss 233 MB
+  epoch 8 step 600/625 loss 0.0003 69.1 img/s rss 267 MB
+epoch 8: train loss 0.0018 acc 0.9995 | val loss 0.0229 acc 0.9966 F1 0.9966 | 602.3 s · peak 703 MB · best
+  epoch 9 step 0/625 loss 0.0000 24.5 img/s rss 227 MB
+  epoch 9 step 100/625 loss 0.0010 68.4 img/s rss 249 MB
+  epoch 9 step 200/625 loss 0.0001 69.1 img/s rss 254 MB
+  epoch 9 step 300/625 loss 0.0016 69.9 img/s rss 265 MB
+  epoch 9 step 400/625 loss 0.0003 66.4 img/s rss 271 MB
+  epoch 9 step 500/625 loss 0.0000 66.5 img/s rss 247 MB
+  epoch 9 step 600/625 loss 0.0002 67.3 img/s rss 244 MB
+epoch 9: train loss 0.0017 acc 0.9995 | val loss 0.0233 acc 0.9966 F1 0.9966 | 615.5 s · peak 703 MB

@@ -1,0 +1,34 @@
+{
+  "name": "MobileNetV3-Small occupancy classifier",
+  "architecture": "mobilenet_v3_small",
+  "input_size": 128,
+  "version": "phase5-ep9",
+  "sha256": "69aa270f49b7420da198247c33d6349b80ad3b38f80d29f6d850f89f3aa37889",
+  "source_run": "reports/phase5/runs/main_mobilenet_v3_small",
+  "selected_on": "validation F1 (epoch 9)",
+  "trained_on": "40,000 balanced patches (CNR-EXT + PKLot training days)",
+  "test_metrics_patches": {
+    "combined": {
+      "n": 71819,
+      "accuracy": 0.9983569807432574,
+      "precision": 0.9979769598201742,
+      "recall": 0.9987065571926668,
+      "f1": 0.9983416252072969
+    },
+    "test_cnr_ext": {
+      "n": 31819,
+      "accuracy": 0.9977057732801157,
+      "precision": 0.9979751545996826,
+      "recall": 0.998029772329247,
+      "f1": 0.998002462717198
+    },
+    "test_pklot": {
+      "n": 40000,
+      "accuracy": 0.998875,
+      "precision": 0.9979788646994283,
+      "recall": 0.9994216978949804,
+      "f1": 0.9986997601779883
+    }
+  },
+  "positive_class": "occupied"
+}
